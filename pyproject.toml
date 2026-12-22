@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "currency-converter-ai-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "Currency Converter Ai MCP server. Tools: convert currency, batch convert, get rate. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,6 +25,7 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+currency-converter-ai-mcp = "server:main"
 currency_converter_ai_mcp = "server:main"
 
 [tool.pytest.ini_options]
